@@ -9,12 +9,12 @@
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
 \setlength{\tabcolsep}{0pt}
-\newcommand{\ressection}[1]{\vspace{4pt}{\normalsize\bfseries #1}\par\vspace{4pt}\hrule\vspace{5pt}}
-\newcommand{\entry}[3]{\textbf{#1}\hfill {#2}\par\if\relax\detokenize{#3}\relax\vspace{-2pt}\else{\fontsize{9}{11.5}\selectfont\textit{#3}\par}\fi}
+\newcommand{\ressection}[1]{\vspace{3pt}{\normalsize\bfseries #1}\par\vspace{3pt}\hrule\vspace{4pt}}
+\newcommand{\entry}[3]{\textbf{#1}\hfill {#2}\par\if\relax\detokenize{#3}\relax\vspace{-2pt}\else{\fontsize{9}{11}\selectfont\textit{#3}\par}\fi}
 \newenvironment{tightitems}{\setlength{\leftmargini}{1.4em}\begin{itemize}\setlength{\itemsep}{0pt}\setlength{\topsep}{1pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\parskip}{0pt}}{\end{itemize}\vspace{-1pt}}
 \begin{document}
 \color{ink}
-\fontsize{10}{11.5}\selectfont
+\fontsize{10}{11}\selectfont
 \begin{center}
   {\LARGE\bfseries HAOYANG DING}\\[2pt]
   Champaign, IL \quad $\vert$ \quad (608) 960-0703 \quad $\vert$ \quad
@@ -35,6 +35,12 @@ GPA: 3.66/4.00 \quad $\vert$ \quad Dean's List (four semesters)
 \textbf{Data \& Experimentation:} pandas, NumPy, Apache Spark, time-series validation, reproducible analysis
 
 \ressection{Internship}
+\entry{Flexera}{Sep 2025 -- Dec 2025}{Machine Learning Engineering Intern $\vert$ Remote}
+\begin{tightitems}
+  \item Built a sales opportunity win/loss prediction pipeline using \textbf{60+} geographic, temporal, product, and engagement features.
+  \item Compared Logistic Regression, Random Forest, and XGBoost; the project reports \textbf{99.14\% ROC-AUC, 99.80\% PR-AUC, and 0.0259 Brier score}.
+  \item Integrated predictions and diagnostics into a \textbf{React dashboard} for deal-level insights, calibration, feature importance, and regional performance.
+\end{tightitems}
 \entry{Jiangsu Delauney Information Technology Co., Ltd.}{Jun 2024 -- Jul 2024}{Software Development Engineer Intern $\vert$ Nanjing, China}
 \begin{tightitems}
   \item Implemented \textbf{nine C++/ObjectARX command handlers} for AICAD, covering lines, polylines, circles, arcs, ellipses, text, layers, dimensions, and entity selection.
@@ -47,11 +53,6 @@ GPA: 3.66/4.00 \quad $\vert$ \quad Dean's List (four semesters)
 \begin{tightitems}
   \item Built next-session direction forecasts for \textbf{AAPL, MSFT, and NVDA} using market, earnings, SEC, and limited news data.
   \item Purged chronological splits; benchmarked a prevalence baseline, \textbf{Logistic Regression, XGBoost, LSTM, and GRU} by log loss, Brier score, ROC-AUC, and calibration.
-\end{tightitems}
-\entry{Flexera Win/Loss Prediction System \normalfont\textit{Python, React / UW--Madison CS 620 Capstone}}{Sep 2025 -- Dec 2025}{}
-\begin{tightitems}
-  \item Built an \textbf{XGBoost opportunity model} from \textbf{60+} geographic, temporal, product, and engagement features; project results report \textbf{99.14\% ROC-AUC, 99.80\% PR-AUC, and 0.0259 Brier score}.
-  \item Integrated predictions into a \textbf{React dashboard} for deal-level analysis, model performance, calibration, feature importance, regional performance, and competitor insights.
 \end{tightitems}
 \entry{Course Enrollment Optimizer \normalfont\textit{Julia / UW--Madison CS 524}}{Sep 2024 -- Dec 2024}{}
 \begin{tightitems}
