@@ -111,7 +111,8 @@ button {
 .nav-links a:not(.nav-contact):hover,
 .text-link:hover,
 .project-card a:hover,
-.research-item a:hover {
+.research-item a:hover,
+.timeline-item a:hover {
   color: var(--accent);
 }
 
@@ -431,7 +432,8 @@ em {
 }
 
 .project-card a,
-.research-item a {
+.research-item a,
+.timeline-item a {
   display: inline-block;
   margin-top: 12px;
   color: var(--accent);
